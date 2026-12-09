@@ -1,0 +1,10 @@
+google-genai
+groq
+fastapi
+uvicorn[standard]
+python-multipart
+reportlab
+python-dotenv
+supabase
+pymupdf
+sentence-transformers

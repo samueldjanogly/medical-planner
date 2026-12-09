@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+
+# Python environments
+.venv/
+venv/
+
+# Local secrets
+.env
+*.env
+
+node_modules/
+dist/
+converted_pdfs/
